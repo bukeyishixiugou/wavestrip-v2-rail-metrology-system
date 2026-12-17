@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.onnx
+*.engine
+*.db
+*.sqlite
+*.sqlite3
+runs/
+weights/
+data/rsdds/
+data/NEU-DET/
+.pytest_cache/
+.venv/

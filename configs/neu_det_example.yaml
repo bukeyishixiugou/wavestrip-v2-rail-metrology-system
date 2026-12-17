@@ -1,0 +1,14 @@
+# Public NEU-DET Steel Surface Defect Dataset (1,800 images, 6 classes, 1,440/360 split)
+path: ./data/NEU-DET
+train: train/images
+val: test/images
+test: test/images
+
+nc: 6
+names:
+  0: crazing
+  1: inclusion
+  2: patches
+  3: pitted_surface
+  4: rolled-in_scale
+  5: scratches
